@@ -1,0 +1,5 @@
+.areaChart {
+    width: 100%;
+    min-height: 20vh;
+    aspect-ratio: 2;
+}

@@ -1,0 +1,5 @@
+.barChart{
+    width: 100%;
+    aspect-ratio: 1.618;
+    min-height: 80%;
+}

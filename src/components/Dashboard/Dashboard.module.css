@@ -1,0 +1,35 @@
+.dashboard {
+    max-width: 90%;
+    margin: 1em auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2em;
+}
+
+.incidentsOverview {
+    grid-column: 1 / -1;
+}
+
+.incidentsFilters {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: row;
+    select{
+        padding: 5px 10px;
+    }
+}
+
+.card {
+    background-color: #ededed;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 16px;
+}
+
+@media (max-width: 1024px) {
+    .dashboard {
+        grid-template-columns: 1fr;
+        max-width: 95%;
+    }
+}

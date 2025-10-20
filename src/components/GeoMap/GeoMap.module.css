@@ -1,0 +1,38 @@
+.mapSection{
+    width: 90%;
+}
+
+.mapView {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 50vh;
+    width: 80%;
+    margin: auto;
+}
+
+.mapToolTip {
+    position: absolute;
+    background: white;
+    border: 1px solid #ccc;
+    color: black;
+    padding: 8px;
+    border-radius: 4px;
+    pointer-events: none;
+    font-size: 14px;
+}
+
+.legend {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+}
+
+.legendColorBox {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    margin-right: 8px;
+    vertical-align: middle;
+}
